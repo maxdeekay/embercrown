@@ -1,0 +1,179 @@
+# ---------------------------------------------------------------------------
+# OS
+# ---------------------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ---------------------------------------------------------------------------
+# Editors / IDEs
+# ---------------------------------------------------------------------------
+.idea/
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.vs/
+*.swp
+*.swo
+*~
+.fleet/
+*.code-workspace
+
+# ---------------------------------------------------------------------------
+# Env / secrets
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+appsettings.*.Local.json
+appsettings.Local.json
+
+# ---------------------------------------------------------------------------
+# Logs
+# ---------------------------------------------------------------------------
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# ---------------------------------------------------------------------------
+# Frontend (Bun + React + TypeScript + Tailwind + shadcn)
+# ---------------------------------------------------------------------------
+node_modules/
+dist/
+out/
+build/
+*.tgz
+.cache/
+.parcel-cache/
+.turbo/
+.next/
+.vercel/
+coverage/
+*.lcov
+*.tsbuildinfo
+.eslintcache
+.biome-cache/
+
+# Bun
+.bun/
+
+# Tailwind / PostCSS build artifacts (generated CSS only — keep source)
+frontend/public/build/
+
+# TanStack Router generated route tree (uncomment if generated)
+# frontend/src/routeTree.gen.ts
+
+# ---------------------------------------------------------------------------
+# .NET / ASP.NET Core (backend)
+# ---------------------------------------------------------------------------
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Ll]og/
+[Ll]ogs/
+[Dd]ebug/
+[Rr]elease/
+[Dd]ebugPublic/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+msbuild.log
+msbuild.err
+msbuild.wrn
+
+# Visual Studio / Rider
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.dbmdl
+*.jfm
+*.pidb
+*.svclog
+*.scc
+.vs/
+.vshistory/
+.vsconfig
+
+# Build results
+*.dll
+*.exe
+*.pdb
+*.cache
+*.opendb
+*.opensdf
+*.VC.db
+*.VC.opendb
+
+# NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ASP.NET
+PublishScripts/
+publish/
+*.Publish.xml
+*.pubxml
+*.pubxml.user
+*.publishproj
+*.azurePubxml
+
+# EF Core (kept disabled — migrations should be committed; uncomment if generated)
+# Migrations/
+
+# Test results
+TestResults/
+[Tt]est[Rr]esult*/
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+coverage*.info
+
+# JetBrains Rider / ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# ---------------------------------------------------------------------------
+# Docker
+# ---------------------------------------------------------------------------
+docker-compose.override.yml
+.docker/
+
+# ---------------------------------------------------------------------------
+# Database / data
+# ---------------------------------------------------------------------------
+*.sqlite
+*.sqlite3
+*.db
+pgdata/
+postgres-data/
+
+# ---------------------------------------------------------------------------
+# Misc
+# ---------------------------------------------------------------------------
+.tmp/
+tmp/
+*.bak
+*.orig
